@@ -12,6 +12,14 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
+## Aktuelle Version 0.5.9
+
+[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v0.5.9)
+
+PDF/A-Schriftkorrektur, BeoSys-Rechnungsauswahl ohne aktive archivierte Ausgabe, Kunden-E-Mail-Auswahl, zentrale Zuordnungen und korrigierte Arbeitsplatz-Einrichtung. Die Anleitungen wurden auf diesen Stand aktualisiert.
+
+**Bestehende Installation:** Vor Arbeitsplatzupdates das Hauptarchiv sichern und die Servereinrichtung einmal mit dem vorhandenen Archiv aktualisieren. Danach die Arbeitsplätze aktualisieren. Der Ablauf steht in der Installationsanleitung.
+
 ## Anleitungen
 
 - [Benutzerhandbuch](docs/Benutzerhandbuch.pdf)
