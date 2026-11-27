@@ -11,3 +11,9 @@ Die Update-Informationen sind digital signiert. Das Programm prüft zusätzlich 
 Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Software erfordert eine gültige Lizenz; die Veröffentlichung der Installer ist keine Open-Source-Freigabe.
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
+
+## Anleitungen
+
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf)
+- [Installationsanleitung](docs/Installationsanleitung.pdf)
+
