@@ -12,13 +12,13 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 0.5.9
+## Aktuelle Version 0.5.10
 
-[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v0.5.9)
+[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v0.5.10)
 
-PDF/A-Schriftkorrektur, BeoSys-Rechnungsauswahl ohne aktive archivierte Ausgabe, Kunden-E-Mail-Auswahl, zentrale Zuordnungen und korrigierte Arbeitsplatz-Einrichtung. Die Anleitungen wurden auf diesen Stand aktualisiert.
+Version 0.5.10 verschlüsselt die Verbindung zu BeoSys und prüft die mitgelieferten Normprüfprogramme vor dem Start. Für den E-Mail-Versand mit Benutzername wählen Sie STARTTLS oder TLS ab Verbindungsbeginn. Eingangsdateien dürfen bis zu 64 MiB groß sein.
 
-**Bestehende Installation:** Vor Arbeitsplatzupdates das Hauptarchiv sichern und die Servereinrichtung einmal mit dem vorhandenen Archiv aktualisieren. Danach die Arbeitsplätze aktualisieren. Der Ablauf steht in der Installationsanleitung.
+**Update von 0.5.9** · Sichern Sie das bestehende Archiv und installieren Sie den neuen Installer über die vorhandene Arbeitsplatzversion. Das Archivschema passt bereits. Bei einem Stand vor 0.5.9 führen Sie zuerst die zentrale Aktualisierung mit dem vorhandenen Archiv durch. Die Installationsanleitung beschreibt beide Fälle.
 
 ## Anleitungen
 
