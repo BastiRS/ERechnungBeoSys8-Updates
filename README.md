@@ -12,13 +12,13 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 0.5.10
+## Aktuelle Version 0.5.12
 
-[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v0.5.10)
+[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v0.5.12)
 
-Version 0.5.10 verschlüsselt die Verbindung zu BeoSys und prüft die mitgelieferten Normprüfprogramme vor dem Start. Für den E-Mail-Versand mit Benutzername wählen Sie STARTTLS oder TLS ab Verbindungsbeginn. Eingangsdateien dürfen bis zu 64 MiB groß sein.
+Die neue Oberfläche bündelt Ausgangsrechnungen, Eingangsrechnungen und Verlauf. Für die ZUGFeRD-Ausgabe wird das Rechnungsbild aus der Vorlage des aktiven Mandanten erzeugt. Eine andere PDF lässt sich bei Bedarf auswählen. Eingangsrechnungen können nach der Zuordnung direkt oder über die optionale Buchungsvorschau gebucht werden.
 
-**Update von 0.5.9** · Sichern Sie das bestehende Archiv und installieren Sie den neuen Installer über die vorhandene Arbeitsplatzversion. Das Archivschema passt bereits. Bei einem Stand vor 0.5.9 führen Sie zuerst die zentrale Aktualisierung mit dem vorhandenen Archiv durch. Die Installationsanleitung beschreibt beide Fälle.
+In den Einstellungen wählen Sie die Darstellung für den Arbeitsplatz (System, Hell oder Dunkel) und bearbeiten das Versandkonto für den jeweiligen Mandanten.
 
 ## Anleitungen
 
