@@ -12,11 +12,11 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.0.0
+## Aktuelle Version 1.0.4
 
-[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.0.0)
+[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.0.4)
 
-Die neue Oberfläche bündelt Ausgangsrechnungen, Eingangsrechnungen und Verlauf. Für die ZUGFeRD-Ausgabe wird das Rechnungsbild aus der Vorlage des aktiven Mandanten erzeugt. Eine andere PDF lässt sich bei Bedarf auswählen. Eingangsrechnungen können nach der Zuordnung direkt oder über die optionale Buchungsvorschau gebucht werden.
+Version 1.0.4 erweitert die PDF-Ausgabe aus der BeoSys-Mandantenvorlage auf Akonto- und Schlussrechnungen sowie auf verrechnete Anzahlungen. Bei Eingangsrechnungen zeigen Meldungen, welche Angabe fehlt, welche Position zu bearbeiten ist und wie Sie nach einer unterbrochenen Buchung vorgehen.
 
 Unter **Einstellungen → Mandant** verwalten Sie Firmendaten, Versandkonto und PDF-Vorlage. Unter **Einstellungen → Programm** finden Sie Darstellung, Zuordnungen und Verbindungen. Lange PDF-Dateinamen bleiben in der Ausgabe lesbar. Die Buchungsvorschau zeigt Positionen, Buchungsdetails und Schreibfelder in getrennten Reitern.
 
