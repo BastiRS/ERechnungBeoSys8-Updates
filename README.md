@@ -12,9 +12,11 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.0
+## Aktuelle Version 1.1.1
 
-[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.1.0)
+[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.1.1)
+
+Version 1.1.1 korrigiert die Feldrahmen im Rechnungsausgang, die Ausrichtung der Dialogschaltflächen und die Lesbarkeit der Detailansichten im dunklen Design.
 
 Der aktive Mandant steht über den Reitern Ausgang, Eingang und Verlauf. Im Ausgang wählen Sie die Rechnungs-E-Mail im Rechnungskopf. Unter den Positionen finden Sie PDF-Quelle, Erzeugung und Versand.
 
@@ -24,6 +26,6 @@ Unter Einstellungen bleiben Mandant und Programm getrennt. Das Menü Ansicht wec
 
 ## Anleitungen
 
-- [Benutzerhandbuch für Version 1.1.0](docs/Benutzerhandbuch.pdf) · Überarbeitete Ausgabe mit 13 vollständigen Fensteransichten im hellen Design.
+- [Benutzerhandbuch für Version 1.1.1](docs/Benutzerhandbuch.pdf) · Überarbeitete Ausgabe mit 13 vollständigen Fensteransichten im hellen Design.
 - [Installationsanleitung](docs/Installationsanleitung.pdf)
 
