@@ -12,13 +12,15 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.0.4
+## Aktuelle Version 1.1.0
 
-[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.0.4)
+[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.1.0)
 
-Version 1.0.4 erweitert die PDF-Ausgabe aus der BeoSys-Mandantenvorlage auf Akonto- und Schlussrechnungen sowie auf verrechnete Anzahlungen. Bei Eingangsrechnungen zeigen Meldungen, welche Angabe fehlt, welche Position zu bearbeiten ist und wie Sie nach einer unterbrochenen Buchung vorgehen.
+Der aktive Mandant steht über den Reitern Ausgang, Eingang und Verlauf. Im Ausgang wählen Sie die Rechnungs-E-Mail im Rechnungskopf. Unter den Positionen finden Sie PDF-Quelle, Erzeugung und Versand.
 
-Unter **Einstellungen → Mandant** verwalten Sie Firmendaten, Versandkonto und PDF-Vorlage. Unter **Einstellungen → Programm** finden Sie Darstellung, Zuordnungen und Verbindungen. Lange PDF-Dateinamen bleiben in der Ausgabe lesbar. Die Buchungsvorschau zeigt Positionen, Buchungsdetails und Schreibfelder in getrennten Reitern.
+Im Eingang öffnen Sie Adressen und Zahlung, technische Details und den Prüfbericht direkt aus der Rechnung. Die Buchungsvorschau startet größer und bietet eigene Reiter für Positionen, Buchungsdetails und Schreibfelder.
+
+Unter Einstellungen bleiben Mandant und Programm getrennt. Das Menü Ansicht wechselt zwischen System, Hell und Dunkel. Eingabefelder und Schaltflächen richten sich auch bei hoher Windows-Skalierung an gemeinsamen Kanten aus.
 
 ## Anleitungen
 
