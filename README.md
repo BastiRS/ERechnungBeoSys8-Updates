@@ -24,6 +24,6 @@ Unter Einstellungen bleiben Mandant und Programm getrennt. Das Menü Ansicht wec
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf)
+- [Benutzerhandbuch für Version 1.1.0](docs/Benutzerhandbuch.pdf) · Überarbeitete Ausgabe mit 13 vollständigen Fensteransichten im hellen Design.
 - [Installationsanleitung](docs/Installationsanleitung.pdf)
 
