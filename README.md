@@ -12,20 +12,15 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.1
+## Aktuelle Version 1.1.3
 
-[Installer herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/tag/v1.1.1)
+[Installer 1.1.3 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.3/ERechnungBeoSys8-1.1.3-20261204-win-x64-Setup.exe)
 
-Version 1.1.1 korrigiert die Feldrahmen im Rechnungsausgang, die Ausrichtung der Dialogschaltflächen und die Lesbarkeit der Detailansichten im dunklen Design.
-
-Der aktive Mandant steht über den Reitern Ausgang, Eingang und Verlauf. Im Ausgang wählen Sie die Rechnungs-E-Mail im Rechnungskopf. Unter den Positionen finden Sie PDF-Quelle, Erzeugung und Versand.
-
-Im Eingang öffnen Sie Adressen und Zahlung, technische Details und den Prüfbericht direkt aus der Rechnung. Die Buchungsvorschau startet größer und bietet eigene Reiter für Positionen, Buchungsdetails und Schreibfelder.
-
-Unter Einstellungen bleiben Mandant und Programm getrennt. Das Menü Ansicht wechselt zwischen System, Hell und Dunkel. Eingabefelder und Schaltflächen richten sich auch bei hoher Windows-Skalierung an gemeinsamen Kanten aus.
+Bei abweichender BeoSys-Datenbankstruktur können Sie im Prüfbericht „Datenbankstruktur exportieren …“ wählen. Der Einrichtungsassistent speichert die mit dem verwendeten Zugang sichtbare Struktur als ZIP-Datei für den Support. Tabelleninhalte und Anmeldedaten sind vom Export ausgenommen.
 
 ## Anleitungen
 
-- [Benutzerhandbuch für Version 1.1.1](docs/Benutzerhandbuch.pdf) · Überarbeitete Ausgabe mit 13 vollständigen Fensteransichten im hellen Design.
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf)
 - [Installationsanleitung](docs/Installationsanleitung.pdf)
 
+Die Installationsanleitung zeigt den Export auf den Seiten 17 und 18. Auf Seite 18 sehen Sie den vollständigen Prüfbericht mit einem Beispiel für ein fehlendes Leserecht.
