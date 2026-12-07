@@ -12,15 +12,15 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.3
+## Aktuelle Version 1.1.4
 
-[Installer 1.1.3 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.3/ERechnungBeoSys8-1.1.3-20261204-win-x64-Setup.exe)
+[Installer 1.1.4 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.4/ERechnungBeoSys8-1.1.4-20261207-win-x64-Setup.exe)
 
-Bei abweichender BeoSys-Datenbankstruktur können Sie im Prüfbericht „Datenbankstruktur exportieren …“ wählen. Der Einrichtungsassistent speichert die mit dem verwendeten Zugang sichtbare Struktur als ZIP-Datei für den Support. Tabelleninhalte und Anmeldedaten sind vom Export ausgenommen.
+Bei Eingangsrechnungen mit langen Positionsbezeichnungen können Sie direkt in der betroffenen Zeile einen BeoSys-Kurztext mit bis zu 50 Zeichen eingeben. Die Buchungsvorschau und die Buchung verwenden den bestätigten Kurztext. Die vollständige Bezeichnung bleibt im Originalbeleg erhalten.
+
+Die Lieferantensuche zeigt den Pfeilzeiger über der Trefferliste und passt die Höhe der Liste an die Treffer und den verfügbaren Platz an.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf)
-- [Installationsanleitung](docs/Installationsanleitung.pdf)
-
-Die Installationsanleitung zeigt den Export auf den Seiten 17 und 18. Auf Seite 18 sehen Sie den vollständigen Prüfbericht mit einem Beispiel für ein fehlendes Leserecht.
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Kurztexteingabe auf Seite 19
+- [Installationsanleitung](docs/Installationsanleitung.pdf) · Aktualisierung auf Seite 16
