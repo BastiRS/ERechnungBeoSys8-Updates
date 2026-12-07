@@ -12,15 +12,13 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.5
+## Aktuelle Version 1.1.6
 
-[Installer 1.1.5 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.5/ERechnungBeoSys8-1.1.5-20261207-win-x64-Setup.exe)
+[Installer 1.1.6 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.6/ERechnungBeoSys8-1.1.6-20261207-win-x64-Setup.exe)
 
-Die Mandantenangaben lassen sich mit einer gültigen IBAN wieder speichern. Wurde Ihre IBAN zuvor wegen der Prüfsumme abgewiesen, prüfen Sie die gewählte Bankverbindung und speichern Sie die Angaben nach dem Update erneut.
-
-Bei Eingangsrechnungen erklärt der Zuordnungsdialog, warum „Ohne Wareneingang“ bei einem Bestellbezug gesperrt ist. Findet die Suche keinen Treffer, zeigt der Dialog die nächsten Schritte für die Suche oder die Prüfung der offenen Positionen in BeoSys.
+Der Installer erkennt eine vorhandene Arbeitsplatz- oder Serverinstallation des angemeldeten Windows-Benutzers. Klicken Sie auf „Aktualisieren“, um Version 1.1.6 im bisherigen Programmordner zu installieren. Einstellungen und Lizenz bleiben erhalten. Der Einrichtungsassistent wird übersprungen.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Mandantenangaben auf Seite 2, Hilfe zur Wareneingangssuche auf Seiten 20–22
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Updates im Programm prüfen und installieren auf Seite 25
 - [Installationsanleitung](docs/Installationsanleitung.pdf) · Aktualisierung auf Seite 16
