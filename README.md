@@ -12,13 +12,13 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.6
+## Aktuelle Version 1.1.7
 
-[Installer 1.1.6 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.6/ERechnungBeoSys8-1.1.6-20261207-win-x64-Setup.exe)
+[Installer 1.1.7 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.7/ERechnungBeoSys8-1.1.7-20261210-win-x64-Setup.exe)
 
-Der Installer erkennt eine vorhandene Arbeitsplatz- oder Serverinstallation des angemeldeten Windows-Benutzers. Klicken Sie auf „Aktualisieren“, um Version 1.1.6 im bisherigen Programmordner zu installieren. Einstellungen und Lizenz bleiben erhalten. Der Einrichtungsassistent wird übersprungen.
+Unter **Einstellungen → Mandant → Versand** wählen Sie zwischen SMTP und dem lokalen E-Mail-Programm. Bei unveränderten Rechnungen verwendet die Erweiterung das geprüfte Original aus dem Archiv. Bestehende Installationen können Sie mit **Aktualisieren** im bisherigen Programmordner aktualisieren. Einstellungen und Lizenz bleiben erhalten.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Updates im Programm prüfen und installieren auf Seite 25
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Rechnung versenden auf Seite 12, Versandart einrichten auf Seite 28
 - [Installationsanleitung](docs/Installationsanleitung.pdf) · Aktualisierung auf Seite 16
