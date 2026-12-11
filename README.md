@@ -12,13 +12,13 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.7
+## Aktuelle Version 1.1.8
 
-[Installer 1.1.7 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.7/ERechnungBeoSys8-1.1.7-20261210-win-x64-Setup.exe)
+[Installer 1.1.8 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.8/ERechnungBeoSys8-1.1.8-20261211-win-x64-Setup.exe)
 
-Unter **Einstellungen → Mandant → Versand** wählen Sie zwischen SMTP und dem lokalen E-Mail-Programm. Bei unveränderten Rechnungen verwendet die Erweiterung das geprüfte Original aus dem Archiv. Bestehende Installationen können Sie mit **Aktualisieren** im bisherigen Programmordner aktualisieren. Einstellungen und Lizenz bleiben erhalten.
+Unter **Einstellungen → Mandant → Versand** können Sie für den Direktversand eine Kopie im Gesendet-Ordner des Absenderpostfachs einrichten. Wurde eine Rechnung bereits versendet, nennt die Rückfrage Rechnungsnummer und Empfängeradresse. Erst mit **Ja** geben Sie einen weiteren Versand frei.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Rechnung versenden auf Seite 12, Versandart einrichten auf Seite 28
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Erneuter Versand auf Seite 14, Gesendet-Kopie auf den Seiten 30 und 31
 - [Installationsanleitung](docs/Installationsanleitung.pdf) · Aktualisierung auf Seite 16
