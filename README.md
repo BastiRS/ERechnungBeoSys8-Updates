@@ -12,13 +12,15 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.8
+## Aktuelle Version 1.1.9
 
-[Installer 1.1.8 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.8/ERechnungBeoSys8-1.1.8-20261211-win-x64-Setup.exe)
+[Installer 1.1.9 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.9/ERechnungBeoSys8-1.1.9-20261214-win-x64-Setup.exe)
 
-Unter **Einstellungen → Mandant → Versand** können Sie für den Direktversand eine Kopie im Gesendet-Ordner des Absenderpostfachs einrichten. Wurde eine Rechnung bereits versendet, nennt die Rückfrage Rechnungsnummer und Empfängeradresse. Erst mit **Ja** geben Sie einen weiteren Versand frei.
+Das Programm, der Einrichtungsassistent und die Arbeitsplatzdiagnose verwenden jetzt die systemweit installierte .NET 10 Desktop Runtime (x64). Damit lässt sich das Programm auch dann starten, wenn im Benutzerkonto ein anderer .NET-Pfad hinterlegt ist.
+
+Falls das Programm beim Start nach .NET fragt, laden Sie den Installer direkt herunter. Starten Sie ihn mit dem Windows-Konto der bisherigen Installation und klicken Sie auf „Aktualisieren“. Einstellungen und Lizenz bleiben erhalten. Nur wenn die Laufzeit fehlt, kann Windows für deren Installation eine Administratorfreigabe anfordern.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Erneuter Versand auf Seite 14, Gesendet-Kopie auf den Seiten 30 und 31
-- [Installationsanleitung](docs/Installationsanleitung.pdf) · Aktualisierung auf Seite 16
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Starthilfe bei einer .NET-Meldung auf Seite 36
+- [Installationsanleitung](docs/Installationsanleitung.pdf) · Fehlerhilfe auf Seite 15 und Aktualisierung auf Seite 16
