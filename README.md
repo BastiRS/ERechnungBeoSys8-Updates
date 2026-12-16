@@ -12,15 +12,19 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.9
+## Aktuelle Version 1.1.10
 
-[Installer 1.1.9 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.9/ERechnungBeoSys8-1.1.9-20261214-win-x64-Setup.exe)
+[Installer 1.1.10 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.10/ERechnungBeoSys8-1.1.10-20261216-win-x64-Setup.exe)
 
-Das Programm, der Einrichtungsassistent und die Arbeitsplatzdiagnose verwenden jetzt die systemweit installierte .NET 10 Desktop Runtime (x64). Damit lässt sich das Programm auch dann starten, wenn im Benutzerkonto ein anderer .NET-Pfad hinterlegt ist.
+Bei Eingangsrechnungen erkennt das Programm den Einheitencode EA als Stück. Die Rechnungsmenge bleibt unverändert. Ist die Bezeichnung länger als 50 Zeichen, geben Sie in der Position einen BeoSys-Kurztext ein.
 
-Falls das Programm beim Start nach .NET fragt, laden Sie den Installer direkt herunter. Starten Sie ihn mit dem Windows-Konto der bisherigen Installation und klicken Sie auf „Aktualisieren“. Einstellungen und Lizenz bleiben erhalten. Nur wenn die Laufzeit fehlt, kann Windows für deren Installation eine Administratorfreigabe anfordern.
+Enthält der Beleg nur eine Bestellposition ohne Bestellnummer, prüfen Sie den Wareneingang. Wenn keiner passt, können Sie „Ohne Wareneingang“ wählen. Bei einer Bestellnummer bleibt die Zuordnung erforderlich.
+
+Für vollständig bezahlte Rechnungen öffnet sich die Buchungsvorschau. Prüfen Sie unter „Buchungsdetails“ den gezahlten Betrag und den Restbetrag von 0,00 €. Bestätigen Sie „Als bezahlt übernehmen“ nur, wenn die Zahlung tatsächlich erfolgt ist. Der Zahlungsausgang bleibt gesperrt. Teilzahlungen und unklare Beträge klären Sie direkt in BeoSys.
+
+Öffnen Sie den Installer mit dem Windows-Konto der bisherigen Installation und klicken Sie auf **Aktualisieren**. Einstellungen und Lizenz bleiben erhalten.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Starthilfe bei einer .NET-Meldung auf Seite 36
-- [Installationsanleitung](docs/Installationsanleitung.pdf) · Fehlerhilfe auf Seite 15 und Aktualisierung auf Seite 16
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Stückzahl und Zahlung am Beispiel auf Seite 22
+- [Installationsanleitung](docs/Installationsanleitung.pdf) · Bestehende Installation aktualisieren auf Seite 16
