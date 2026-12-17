@@ -12,19 +12,19 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.10
+## Aktuelle Version 1.1.11
 
-[Installer 1.1.10 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.10/ERechnungBeoSys8-1.1.10-20261216-win-x64-Setup.exe)
+[Installer 1.1.11 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.11/ERechnungBeoSys8-1.1.11-20261217-win-x64-Setup.exe)
 
-Bei Eingangsrechnungen erkennt das Programm den Einheitencode EA als Stück. Die Rechnungsmenge bleibt unverändert. Ist die Bezeichnung länger als 50 Zeichen, geben Sie in der Position einen BeoSys-Kurztext ein.
+Unter „Mandant → Versand“ können Sie eine eigene HTML-Vorlage mit Firmenlogo für den Direktversand oder das lokale Mailprogramm wählen. Lokal lassen sich auch Textbausteine des Mailprogramms und Vorlagen des klassischen Outlook verwenden.
 
-Enthält der Beleg nur eine Bestellposition ohne Bestellnummer, prüfen Sie den Wareneingang. Wenn keiner passt, können Sie „Ohne Wareneingang“ wählen. Bei einer Bestellnummer bleibt die Zuordnung erforderlich.
+Beim Eingangsimport können Sie eine abweichende Lieferanten-USt-IdNr. nach Prüfung für diesen Beleg bestätigen. Die Stammdaten bleiben unverändert. Lange Positionsbezeichnungen erhalten einen bearbeitbaren Kurztext. Separate Portozeilen ohne Bestellposition lassen sich über „Zusatzkosten …“ zuordnen.
 
-Für vollständig bezahlte Rechnungen öffnet sich die Buchungsvorschau. Prüfen Sie unter „Buchungsdetails“ den gezahlten Betrag und den Restbetrag von 0,00 €. Bestätigen Sie „Als bezahlt übernehmen“ nur, wenn die Zahlung tatsächlich erfolgt ist. Der Zahlungsausgang bleibt gesperrt. Teilzahlungen und unklare Beträge klären Sie direkt in BeoSys.
+Prüfen Sie Bezeichnung und Sachbearbeiter in der Buchungsvorbereitung. Sie können „Keine FiBu-Übergabe“ und „Für Zahlungsausgang sperren“ einzeln ändern. Bei vollständig bezahlten Rechnungen ist die Zahlungssperre vorausgewählt.
 
 Öffnen Sie den Installer mit dem Windows-Konto der bisherigen Installation und klicken Sie auf **Aktualisieren**. Einstellungen und Lizenz bleiben erhalten.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Stückzahl und Zahlung am Beispiel auf Seite 22
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Zusatzkosten auf Seite 21, E-Mail-Vorlagen ab Seite 33
 - [Installationsanleitung](docs/Installationsanleitung.pdf) · Bestehende Installation aktualisieren auf Seite 16
