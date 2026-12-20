@@ -12,19 +12,21 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.11
+## Aktuelle Version 1.1.12
 
-[Installer 1.1.11 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.11/ERechnungBeoSys8-1.1.11-20261217-win-x64-Setup.exe)
+[Installer 1.1.12 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.12/ERechnungBeoSys8-1.1.12-20261220-win-x64-Setup.exe)
 
-Unter „Mandant → Versand“ können Sie eine eigene HTML-Vorlage mit Firmenlogo für den Direktversand oder das lokale Mailprogramm wählen. Lokal lassen sich auch Textbausteine des Mailprogramms und Vorlagen des klassischen Outlook verwenden.
+Beim Eingangsimport können Sie eine abweichende Schreibweise des Empfängers für die einzelne Rechnung bestätigen, wenn die Empfänger-USt-IdNr. fehlt. Vergleichen Sie dabei Name, Anschrift und Mandant. Eine abweichende Empfänger-USt-IdNr. sperrt die Buchung weiterhin.
 
-Beim Eingangsimport können Sie eine abweichende Lieferanten-USt-IdNr. nach Prüfung für diesen Beleg bestätigen. Die Stammdaten bleiben unverändert. Lange Positionsbezeichnungen erhalten einen bearbeitbaren Kurztext. Separate Portozeilen ohne Bestellposition lassen sich über „Zusatzkosten …“ zuordnen.
+Bei der Zuordnung zum Wareneingang zeigt die Anwendung abweichende Bestell- und Lieferangaben an. „Ohne Wareneingang“ ist nach Prüfung auch mit Bestellnummer möglich. Die offene Liefermenge bleibt dabei unverändert.
 
-Prüfen Sie Bezeichnung und Sachbearbeiter in der Buchungsvorbereitung. Sie können „Keine FiBu-Übergabe“ und „Für Zahlungsausgang sperren“ einzeln ändern. Bei vollständig bezahlten Rechnungen ist die Zahlungssperre vorausgewählt.
+Unter „Kontierung“ können Sie lange Artikelnummern freier Positionen kürzen und unbekannten Einheitencodes eine gleichwertige BeoSys-Einheit zuordnen. Mengen werden nicht umgerechnet. Prüfen Sie unklare Skontoangaben unter „Zahlung und Buchungsdaten“.
+
+Die Buchungsvorschau zeigt die bestätigten Abweichungen. Originalrechnung und Stammdaten bleiben unverändert.
 
 Öffnen Sie den Installer mit dem Windows-Konto der bisherigen Installation und klicken Sie auf **Aktualisieren**. Einstellungen und Lizenz bleiben erhalten.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Zusatzkosten auf Seite 21, E-Mail-Vorlagen ab Seite 33
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Abweichungen ab Seite 19, E-Mail-Vorlagen ab Seite 37
 - [Installationsanleitung](docs/Installationsanleitung.pdf) · Bestehende Installation aktualisieren auf Seite 16
