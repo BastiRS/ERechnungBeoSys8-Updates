@@ -12,21 +12,21 @@ Der Quellcode bleibt privat und ist hier nicht enthalten. Die Nutzung der Softwa
 
 Dieses Repository enthält keine betrieblichen Einstellungen, Zugangsdaten, persönlichen Lizenzen oder Rechnungen.
 
-## Aktuelle Version 1.1.12
+## Aktuelle Version 1.1.13
 
-[Installer 1.1.12 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.12/ERechnungBeoSys8-1.1.12-20261220-win-x64-Setup.exe)
+[Installer 1.1.13 herunterladen](https://github.com/BastiRS/ERechnungBeoSys8-Updates/releases/download/v1.1.13/ERechnungBeoSys8-1.1.13-20261221-win-x64-Setup.exe)
 
-Beim Eingangsimport können Sie eine abweichende Schreibweise des Empfängers für die einzelne Rechnung bestätigen, wenn die Empfänger-USt-IdNr. fehlt. Vergleichen Sie dabei Name, Anschrift und Mandant. Eine abweichende Empfänger-USt-IdNr. sperrt die Buchung weiterhin.
+Eingangsrechnungen lassen sich auf mehrere Wareneingänge verteilen. Über „Mengen aufteilen …“ können Sie unterstützte Packungen in Stück umrechnen. Die Vorbereitung zeigt bei Abweichungen die betroffene Position und den nächsten Schritt.
 
-Bei der Zuordnung zum Wareneingang zeigt die Anwendung abweichende Bestell- und Lieferangaben an. „Ohne Wareneingang“ ist nach Prüfung auch mit Bestellnummer möglich. Die offene Liefermenge bleibt dabei unverändert.
+Bei der Zuordnung werden offene Mengen, Fremdbearbeitung, Zuschnitte, Liefergewichte und Preiseinheiten berücksichtigt. Separates Porto kann nach Prüfung auch mit Bestellpositionsbezug als Zusatzkosten erfasst werden.
 
-Unter „Kontierung“ können Sie lange Artikelnummern freier Positionen kürzen und unbekannten Einheitencodes eine gleichwertige BeoSys-Einheit zuordnen. Mengen werden nicht umgerechnet. Prüfen Sie unklare Skontoangaben unter „Zahlung und Buchungsdaten“.
+Die Übernahme unterstützt gemischte Steuersätze von 7 und 19 Prozent, verteilbare Belegrabatte und Zuschläge sowie ausgewiesene Teilzahlungen. Prüfen Sie Restbetrag, Skontobasis und bis zu zwei Skontostufen in den Zahlungsdaten.
 
-Die Buchungsvorschau zeigt die bestätigten Abweichungen. Originalrechnung und Stammdaten bleiben unverändert.
+Für wiederkehrende Rechnungen können Sie Kontierungen und Zahlungsfristen nach der Buchung lokal als Vorschlag speichern. Wareneingänge und Bestätigungen prüfen Sie bei jedem Beleg neu.
 
 Öffnen Sie den Installer mit dem Windows-Konto der bisherigen Installation und klicken Sie auf **Aktualisieren**. Einstellungen und Lizenz bleiben erhalten.
 
 ## Anleitungen
 
-- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Abweichungen ab Seite 19, E-Mail-Vorlagen ab Seite 37
+- [Benutzerhandbuch](docs/Benutzerhandbuch.pdf) · Eingangsimport ab Seite 15, Abweichungen ab Seite 19, E-Mail-Vorlagen ab Seite 42
 - [Installationsanleitung](docs/Installationsanleitung.pdf) · Bestehende Installation aktualisieren auf Seite 16
